@@ -1,0 +1,14 @@
+name: Build 
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+jobs:
+  build:
+    name: Build env
+    runs-on: ubuntu-24.04
+    steps:
+      - name: config
+        run: "echo projet initialisé"
