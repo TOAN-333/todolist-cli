@@ -38,6 +38,8 @@ jobs:
         cache: maven
     - name: Build with Maven
       run: mvn -B package --file pom.xml
+    - name: Generate Jacoco reporter
+      run: mvn jacoco:report
     - name: jacoco-reporter
       uses: PavanMudigonda/jacoco-reporter@v5.2.1
       with:
